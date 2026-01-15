@@ -1,0 +1,11 @@
+@if (loading) {
+<p>Loading...</p>
+} @else {
+<ol>
+    @for (item of menuLinks; track $index) {
+    <li>
+        <a href="{{ item.link }}">{{ item.title }}</a>
+    </li>
+    }
+</ol>
+}
